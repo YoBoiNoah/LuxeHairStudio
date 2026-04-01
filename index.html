@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Luxe Hair Studio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:'Poppins',sans-serif;
+  color:#fff;
+
+  /* TEXTURED LUXURY BACKGROUND */
+  background:
+    radial-gradient(circle at 20% 30%, rgba(212,175,55,0.15), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(255,255,255,0.05), transparent 40%),
+    linear-gradient(180deg,#000,#0a0a0a);
+
+}
+
+/* NAV */
+.navbar{
+  position:fixed;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  padding:20px 60px;
+  background:rgba(0,0,0,0.8);
+  backdrop-filter:blur(10px);
+}
+
+.logo{
+  font-family:'Playfair Display';
+  color:#d4af37;
+  font-size:26px;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  background:url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') center/cover;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+}
+
+.hero::after{
+  content:"";
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:linear-gradient(to bottom, rgba(0,0,0,0.6), #000);
+}
+
+.hero-content{
+  position:relative;
+  text-align:center;
+}
+
+.hero h1{
+  font-family:'Playfair Display';
+  font-size:60px;
+}
+
+.btn{
+  background:#d4af37;
+  padding:14px 30px;
+  border:none;
+  margin-top:20px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.btn:hover{
+  box-shadow:0 0 15px #d4af37;
+}
+
+/* GLASS CARD */
+.glass{
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(12px);
+  border:1px solid rgba(212,175,55,0.3);
+  border-radius:12px;
+}
+
+/* PACKAGES */
+.packages{
+  display:flex;
+  gap:30px;
+  justify-content:center;
+  padding:80px;
+  flex-wrap:wrap;
+}
+
+.card{
+  width:280px;
+  padding:20px;
+  text-align:center;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 25px rgba(212,175,55,0.3);
+}
+
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.price{
+  color:#d4af37;
+  font-size:24px;
+}
+
+/* SECTIONS */
+.section{
+  padding:80px 20px;
+  text-align:center;
+}
+
+h2{
+  font-family:'Playfair Display';
+  margin-bottom:20px;
+}
+
+.divider{
+  width:80px;
+  height:2px;
+  background:#d4af37;
+  margin:15px auto;
+}
+
+/* TESTIMONIALS */
+.review{
+  max-width:600px;
+  margin:20px auto;
+}
+
+/* FAQ */
+.faq-item{
+  margin:15px auto;
+  max-width:600px;
+  text-align:left;
+}
+
+/* GALLERY */
+.gallery{
+  display:flex;
+}
+
+.gallery img{
+  width:25%;
+  height:220px;
+  object-fit:cover;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">Luxe Hair Studio</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Luxury Hair Experience</h1>
+    <button class="btn">Book Now</button>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="packages">
+
+<div class="card glass">
+<img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e">
+<h3>Precision Haircut</h3>
+<p class="price">$50</p>
+<p>Modern cuts tailored to your style.</p>
+</div>
+
+<div class="card glass">
+<img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1">
+<h3>Color & Styling</h3>
+<p class="price">$120</p>
+<p>Rich color with professional finish.</p>
+</div>
+
+<div class="card glass">
+<img src="https://images.unsplash.com/photo-1582095133179-bfd08e2fc6b3">
+<h3>Luxury Package</h3>
+<p class="price">$250</p>
+<p>Full transformation & treatment.</p>
+</div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="section">
+<h2>About Our Company</h2>
+<div class="divider"></div>
+<p style="max-width:700px;margin:auto;">
+At Luxe Hair Studio, we specialize in delivering high-end hair experiences that blend modern styling, precision techniques, and premium products. Our mission is to create a welcoming, relaxing environment where every client leaves feeling confident and elevated.
+</p>
+</section>
+
+<!-- SPECIAL OFFERS -->
+<section class="section glass">
+<h2>Special Offers</h2>
+<div class="divider"></div>
+<p>✨ 20% off first-time clients</p>
+<p>✨ Free consultation with any color service</p>
+<p>✨ Bridal packages starting at $400</p>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section">
+<h2>What Our Clients Say</h2>
+<div class="divider"></div>
+
+<div class="review">
+<p>"Absolutely the best salon experience I've ever had."</p>
+<p>★★★★★</p>
+</div>
+
+<div class="review">
+<p>"My hair has never looked better — true professionals."</p>
+<p>★★★★★</p>
+</div>
+
+<div class="review">
+<p>"Beautiful atmosphere and amazing service."</p>
+<p>★★★★☆</p>
+</div>
+
+</section>
+
+<!-- FAQ -->
+<section class="section">
+<h2>FAQ</h2>
+<div class="divider"></div>
+
+<div class="faq-item">
+<strong>Do I need an appointment?</strong>
+<p>Walk-ins are welcome, but we recommend booking in advance.</p>
+</div>
+
+<div class="faq-item">
+<strong>What products do you use?</strong>
+<p>We use premium salon-grade products for best results.</p>
+</div>
+
+<div class="faq-item">
+<strong>Do you offer consultations?</strong>
+<p>Yes, all major services include a consultation.</p>
+</div>
+
+</section>
+
+<!-- GALLERY -->
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1">
+<img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e">
+<img src="https://images.unsplash.com/photo-1582095133179-bfd08e2fc6b3">
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9">
+</div>
+
+<footer>
+<p>© 2026 Luxe Hair Studio</p>
+</footer>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
